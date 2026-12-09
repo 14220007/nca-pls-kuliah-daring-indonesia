@@ -1,0 +1,152 @@
+== 00_scores
+(31212, 11)
+== 01_nca_pooled_and_country
+  cond      n  countries  d_100   d_99   p_99   d_95
+0   TS  13788         76   0.00  0.167  0.005  0.344
+1   AS   7767         76   0.00  0.149  0.005  0.286
+2  SCO  12525         76   0.00  0.146  0.005  0.323
+3  ACO   9852         76   0.00  0.115  0.005  0.260
+4   LT  15690         77   0.00  0.203  0.005  0.365
+5   CS  15432         77   0.06  0.333  0.005  0.482
+6  PAE  14898         77   0.00  0.111  0.005  0.222
+7  WOR  14678         77   0.00  0.042  0.905  0.188
+8  NAE  14866         77   0.00  0.094  0.005  0.219
+       50         60         70         75         80
+TS    0.0  25.000000  25.000000  25.000000  31.250000
+AS    0.0  10.714286  14.285714  14.285714  46.428571
+SCO   0.0   0.000000   0.000000   0.000000  50.000000
+ACO   0.0   0.000000   0.000000   0.000000  25.000000
+LT    0.0  25.000000  25.000000  25.000000  56.250000
+CS   25.0  39.285714  42.857143  42.857143  46.428571
+PAE   0.0   0.000000  16.666667  16.666667  25.000000
+WOR   0.0   0.000000   0.000000   0.000000   0.000000
+NAE   0.0  12.500000  12.500000  12.500000  25.000000
+cond
+ACO    23
+AS     20
+CS     32
+LT     32
+PAE    31
+TS     30
+Name: country, dtype: int64
+TS rank IDN [5] of 30
+                    country    n  d_sub_mean     lo     hi  mean_x
+0  United States of America  198       0.368  0.236  0.485  72.980
+1                Mozambique  104       0.305  0.288  0.334  59.736
+2                Bangladesh  230       0.300  0.154  0.474  58.397
+3                     Chile  866       0.292  0.171  0.417  56.741
+4                 Indonesia  371       0.291  0.042  0.455  59.872
+5                  Portugal  759       0.254  0.139  0.375  59.667
+6                    Brazil  176       0.252  0.119  0.391  58.345
+7              South Africa  101       0.245  0.245  0.245  44.554
+LT rank IDN [22] of 32
+                country     n  d_sub_mean     lo     hi  mean_x
+0                 Spain   130       0.510  0.375  0.577  91.538
+1                Brazil   216       0.432  0.330  0.542  75.231
+2              Portugal   840       0.418  0.166  0.688  91.689
+3  United Arab Emirates   174       0.411  0.130  0.573  88.649
+4             Argentina   271       0.410  0.244  0.542  84.225
+5               Germany   226       0.358  0.125  0.583  92.727
+6                 Egypt   168       0.327  0.194  0.438  74.330
+7                 Italy  1072       0.308  0.092  0.500  92.287
+CS rank IDN [30] of 32
+                    country    n  d_sub_mean     lo     hi  mean_x
+0                    Brazil  212       0.489  0.356  0.563  65.246
+1                  Portugal  822       0.385  0.150  0.583  78.272
+2  United States of America  202       0.375  0.264  0.524  83.257
+3                     Spain  128       0.367  0.232  0.456  76.283
+4              South Africa  142       0.365  0.243  0.470  54.552
+5                     Ghana  249       0.359  0.236  0.455  62.106
+6                     Kenya  104       0.346  0.344  0.360  62.328
+7                Kyrgyzstan  172       0.346  0.246  0.503  66.653
+== 02_heldback_and_regression
+n core 13076 76 held back any % 13.86509635974304 {'TS': np.float64(5.2462526766595285), 'LT': np.float64(4.351483634138881), 'CS': np.float64(7.884674212297339)}
+LO mean held vs not {'mean': {0: 50.8, 1: 30.9}, 'count': {0: 11263, 1: 1813}}
+                                group      n  hb_TS  hb_LT  hb_CS  hb_any    LO
+0                                 All  13076    5.2    4.4    7.9    13.9  48.0
+1                       Readiness Low   4378    7.0   10.8   15.3    24.9  42.2
+2                    Readiness Middle   4140    4.6    1.6    5.4    10.1  48.8
+3                      Readiness High   4377    4.1    0.4    2.8     6.3  53.1
+4                           Indonesia    349    2.0    4.6   13.8    16.0  48.8
+5                        Female = yes   8565    4.6    4.0    8.1    13.5  48.2
+6                         Female = no   4338    6.4    4.9    7.4    14.4  48.0
+7          Financial difficulty = yes   5452    6.1    6.9   10.5    18.1  45.9
+8           Financial difficulty = no   6537    4.1    1.9    5.2     9.5  50.2
+9                  Postgraduate = yes   2340    4.7    2.6    6.2    10.7  53.6
+10                  Postgraduate = no  10607    5.4    4.6    8.2    14.5  46.8
+11                    Part-time = yes   1363    4.9    4.8   10.0    14.7  48.9
+12                     Part-time = no  11637    5.3    4.3    7.6    13.7  47.9
+13                International = yes    744    4.7    2.4    6.0    11.0  51.5
+14                 International = no  12261    5.3    4.4    8.0    14.1  47.8
+15                     Field Arts&Hum   1382    4.3    3.7    9.6    14.2  46.6
+16                       Field Social   5009    4.1    3.8    7.1    11.7  50.4
+17                      Field Applied   4039    6.9    4.7    8.4    16.2  46.6
+18                      Field Natural   2446    5.2    4.7    7.4    13.7  46.4
+19  Indonesia: Financial difficulty=1    188    1.6    4.8   14.4    17.0  46.7
+20  Indonesia: Financial difficulty=0    131    2.3    3.8   13.0    14.5  50.8
+logit n 11347
+                         OR     lo     hi      p
+Intercept             0.353  0.304  0.411  0.000
+C(field)[T.Arts&Hum]  0.920  0.708  1.195  0.532
+C(field)[T.Natural]   0.964  0.803  1.158  0.696
+C(field)[T.Social]    0.779  0.656  0.925  0.004
+female                1.112  0.930  1.330  0.243
+fin_diff              1.698  1.505  1.916  0.000
+postgrad              0.789  0.657  0.947  0.011
+parttime              1.042  0.883  1.229  0.628
+intl                  0.977  0.705  1.352  0.886
+                  cond   k  rho_ready_d     p1  rho_meanx_d     p2
+0                   TS  30       -0.382  0.037       -0.054  0.777
+1                   LT  32        0.562  0.001        0.658  0.000
+2                   CS  32       -0.087  0.636       -0.081  0.659
+3  hb_any vs readiness  55       -0.823  0.000          NaN    NaN
+OLS n 4419 72 R2 0.438 IDN n 209 R2 0.338
+     beta_global  p_global  beta_IDN  p_IDN
+TS         0.067     0.008     0.202  0.008
+AS         0.140     0.000     0.186  0.008
+SCO        0.171     0.000     0.104  0.151
+ACO        0.154     0.000     0.193  0.018
+LT        -0.005     0.708    -0.048  0.471
+CS         0.124     0.000     0.035  0.652
+PAE        0.135     0.000     0.117  0.030
+WOR        0.034     0.099     0.062  0.280
+NAE        0.110     0.000     0.049  0.355
+== 03_sensitivity_accuracy_target
+   acc  LO_target   all   Low  Middle  High  Indonesia
+0  1.0         70   8.7  17.2     5.4   3.2        6.6
+1  1.0         75   8.7  17.2     5.4   3.2        6.6
+2  1.0         80  13.9  24.9    10.1   6.3       16.0
+3  1.0         70  13.9  24.9    10.1   6.3       16.0
+4  1.0         75  13.9  24.9    10.1   6.3       16.0
+5  1.0         80  25.8  45.5    20.5  11.0       48.1
+6  1.0         70  21.6  35.4    17.4  11.7       22.9
+7  1.0         75  21.6  35.4    17.4  11.7       22.9
+8  1.0         80  49.1  69.3    46.9  31.0       76.2
+== 04_reliability_groups_equal_n
+alpha global / IDN
+TS 0.784 0.803 15697
+AS 0.908 0.882 8597
+SCO 0.859 0.726 15316
+ACO 0.894 0.852 12109
+LT 0.825 0.682 17406
+CS 0.891 0.851 17085
+WOR 0.792 0.803 20498
+PAE 0.763 0.671 20854
+NAE 0.808 0.758 20781
+LO 0.787 0.696 16301
+/tmp/claude-0/s/231378618898/scratchpad/repo_aeds/code/04_reliability_groups_equal_n.py:10: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  X=D[u]; print('analytic n',u.sum(), X.Q1.nunique())
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/231378618898/scratchpad/repo_aeds/code/04_reliability_groups_equal_n.py", line 10, in <module>
+    X=D[u]; print('analytic n',u.sum(), X.Q1.nunique())
+      ~^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/frame.py", line 4369, in __getitem__
+    return self._getitem_bool_array(key)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/frame.py", line 4425, in _getitem_bool_array
+    key = check_bool_indexer(self.index, key)
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexing.py", line 2677, in check_bool_indexer
+    raise IndexingError(
+    ...<3 lines>...
+    )
+pandas.errors.IndexingError: Unalignable boolean Series provided as indexer (index of the boolean Series and of the indexed object do not match).
